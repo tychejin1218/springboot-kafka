@@ -7,7 +7,7 @@ Spring Boot에서 Kafka로 메시지를 보내고 받는 예제입니다.
 |---|---|
 | [springboot-kafka-producer](springboot-kafka-producer) | Spring Kafka의 KafkaTemplate으로 메시지 발행 |
 | [springboot-kafka-consumer](springboot-kafka-consumer) | Spring Kafka의 @KafkaListener로 메시지 수신 |
-| [springboot-apach-kafka](springboot-apach-kafka) | Spring Kafka 없이 kafka-clients의 Producer로 직접 발행 |
+| [springboot-apache-kafka](springboot-apache-kafka) | Spring Kafka 없이 kafka-clients의 Producer로 직접 발행 |
 
 환경: Spring Boot 2.7 · JDK 11
 
