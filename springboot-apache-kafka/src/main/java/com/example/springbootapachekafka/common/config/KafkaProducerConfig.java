@@ -1,6 +1,6 @@
-package com.example.springbootapachkafka.common.config;
+package com.example.springbootapachekafka.common.config;
 
-import com.example.springbootapachkafka.peroperties.KafkaProducerProperties;
+import com.example.springbootapachekafka.properties.KafkaProducerProperties;
 import java.util.Properties;
 import lombok.AllArgsConstructor;
 import lombok.extern.slf4j.Slf4j;

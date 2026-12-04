@@ -1,4 +1,4 @@
-package com.example.springbootapachkafka.common.config;
+package com.example.springbootapachekafka.common.config;
 
 import lombok.extern.slf4j.Slf4j;
 import org.apache.kafka.clients.producer.Callback;

@@ -1,10 +1,10 @@
-package com.example.springbootapachkafka;
+package com.example.springbootapachekafka;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class SpringbootApachKafkaApplicationTests {
+class SpringbootApacheKafkaApplicationTests {
 
   @Test
   void contextLoads() {

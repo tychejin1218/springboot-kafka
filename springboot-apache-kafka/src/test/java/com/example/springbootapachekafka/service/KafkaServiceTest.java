@@ -1,6 +1,6 @@
-package com.example.springbootapachkafka.service;
+package com.example.springbootapachekafka.service;
 
-import com.example.springbootapachkafka.peroperties.KafkaProducerProperties;
+import com.example.springbootapachekafka.properties.KafkaProducerProperties;
 import java.util.Arrays;
 import java.util.List;
 import lombok.extern.slf4j.Slf4j;

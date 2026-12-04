@@ -1,13 +1,13 @@
-package com.example.springbootapachkafka;
+package com.example.springbootapachekafka;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
-public class SpringbootApachKafkaApplication {
+public class SpringbootApacheKafkaApplication {
 
   public static void main(String[] args) {
-    SpringApplication.run(SpringbootApachKafkaApplication.class, args);
+    SpringApplication.run(SpringbootApacheKafkaApplication.class, args);
   }
 
 }

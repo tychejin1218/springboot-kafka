@@ -1,4 +1,4 @@
-package com.example.springbootapachkafka.peroperties;
+package com.example.springbootapachekafka.properties;
 
 import lombok.Getter;
 import org.springframework.beans.factory.annotation.Value;

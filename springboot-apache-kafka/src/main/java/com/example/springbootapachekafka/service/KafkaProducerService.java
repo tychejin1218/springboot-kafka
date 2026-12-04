@@ -1,7 +1,7 @@
-package com.example.springbootapachkafka.service;
+package com.example.springbootapachekafka.service;
 
-import com.example.springbootapachkafka.common.config.KafkaCallback;
-import com.example.springbootapachkafka.peroperties.KafkaProducerProperties;
+import com.example.springbootapachekafka.common.config.KafkaCallback;
+import com.example.springbootapachekafka.properties.KafkaProducerProperties;
 import java.util.List;
 import java.util.Properties;
 import lombok.RequiredArgsConstructor;
